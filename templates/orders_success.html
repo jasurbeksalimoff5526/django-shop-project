@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Buyurtma qabul qilindi</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f3f4f6;
+}
+
+.box{
+max-width:600px;
+margin:100px auto;
+background:white;
+padding:40px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+}
+
+h1{
+color:#16a34a;
+margin-bottom:20px;
+}
+
+.order-info{
+margin-top:20px;
+font-size:16px;
+color:#374151;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:12px 20px;
+background:#2563eb;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>Buyurtma muvaffaqiyatli qabul qilindi ✅</h1>
+
+<div class="order-info">
+
+<p><b>Buyurtma ID:</b> {{ order.id }}</p>
+
+<p><b>Telefon:</b> {{ order.phone }}</p>
+
+<p><b>Status:</b> {{ order.status }}</p>
+
+<p><b>Umumiy narx:</b> ${{ order.total_price }}</p>
+
+</div>
+
+<a href="/products/" class="btn">
+Mahsulotlarga qaytish
+</a>
+
+</div>
+
+</body>
+</html>
